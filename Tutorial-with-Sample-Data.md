@@ -1,19 +1,19 @@
 #### Setup
 0. Download
     - 도커 컨테이너가 없는 경우, 만들어준다.
-    ```bash
-    docker run -it --memory="512G" --cpus=128 --name [본인이름_컨테이너명] snuhbmi/preproc
-    ```
+        ```bash
+        docker run -it --memory="512G" --cpus=128 --name [본인이름_컨테이너명] snuhbmi/preproc
+        ```
     - sample data와 reference를 다운받고 압축을 풀어준다.
-    ```bash
-    wget https://www.dropbox.com/s/695b6dh232vnfnj/sample-data.tar.gz
-    tar -xvf sample-data.tar.gz && rm sample-data.tar.gz
-    ```
+        ```bash
+        wget https://www.dropbox.com/s/695b6dh232vnfnj/sample-data.tar.gz
+        tar -xvf sample-data.tar.gz && rm sample-data.tar.gz
+        ```
     - Snakemake 파일들을 data 폴더와 generef 폴더가 있는 디렉토리(sample-data)에 다운 받는다.
-    ```bash
-    cd sample-data
-    svn checkout https://github.com/bmi-rna-pipeline/bulk-rnaseq-preproc/trunk/workflow
-    ```
+        ```bash
+        cd sample-data
+        svn checkout https://github.com/bmi-rna-pipeline/bulk-rnaseq-preproc/trunk/workflow
+        ```
 1. Data setup
     - “data” 폴더를 보면 샘플 데이터가 포함되어 있다.
         - 샘플 데이터는 Saccharomyces cerevisiae (yeast) fastq파일로, **[GSE212193](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212193)**의 일부 데이터이다.
