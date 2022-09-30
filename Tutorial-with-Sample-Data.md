@@ -7,9 +7,9 @@
     docker run -it --memory="512G" --cpus=128 --name [본인이름_컨테이너명] bmi_rnaseq_preproc:version2
     ```
 
-    - Github에서 sample data와 reference를 다운받는다.
+    - sample data와 reference를 다운받는다.
     ```
-    svn checkout https://github.com/bmi-rna-pipeline/bulk-rnaseq-preproc/trunk/sample-data
+    wget https://www.dropbox.com/s/1qhbkbb4s96kip2/sample-data.tar
     ```
     
 1. Data setup
