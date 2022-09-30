@@ -66,10 +66,10 @@
 
 #### Snakemake 실행
 Snakemake 실행
-- Working directory에 cd 해준다. 투토리얼은 snakemake-tutorial 폴더에 cd되어있으면 된다.
+- Working directory에 cd 해준다. 투토리얼은 sample-data 폴더에 cd되어있으면 된다.
     
     ```bash
-    cd snakemake-tutorial
+    cd sample-data
     ```
     
 - 일단, dry run을 실행해주어, 코드나 파일명에 문제가 없는지 확인한다. 만약 여기서 에러가 난다면, data 폴더와 generef 폴더의 파일들의 확장자와 형식을 다시 확인한다.
