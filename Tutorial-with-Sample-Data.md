@@ -51,6 +51,11 @@
         - stranded: True or False로 설정 (투토리얼 샘플 데이터는 True).
         - sortmeRNA: True or False로 설정. rRNA를 제거해야 하는 경우 True로 설정해준다.
             - 투토리얼에서는 True로 설정하여 직접 해보면 좋지만, 오래 걸리기 때문에 만약 시간이 부족하면 False로 설정해도 된다.
+            - 주의: indexdb_rna를 실행해서 index를 만들어야 sortmerna가 정상적으로 작동한다.
+              ```bash
+              /sortmerna-2.1b/indexdb_rna --ref \
+/sortmerna-2.1b/rRNA_databases/silva-bac-16s-id90.fasta,/sortmerna-2.1b/index/silva-bac-16s-db:/sortmerna-2.1b/rRNA_databases/silva-bac-23s-id98.fasta,/sortmerna-2.1b/index/silva-bac-23s-db:/sortmerna-2.1b/rRNA_databases/silva-arc-16s-id95.fasta,/sortmerna-2.1b/index/silva-arc-16s-db:/sortmerna-2.1b/rRNA_databases/silva-arc-23s-id98.fasta,/sortmerna-2.1b/index/silva-arc-23s-db:/sortmerna-2.1b/rRNA_databases/silva-euk-18s-id95.fasta,/sortmerna-2.1b/index/silva-euk-18s-db:/sortmerna-2.1b/rRNA_databases/silva-euk-28s-id98.fasta,/sortmerna-2.1b/index/silva-euk-28s:/sortmerna-2.1b/rRNA_databases/rfam-5s-database-id98.fasta,/sortmerna-2.1b/index/rfam-5s-db:/sortmerna-2.1b/rRNA_databases/rfam-5.8s-database-id98.fasta,/sortmerna-2.1b/index/rfam-5.8s-db
+              ```
         - rRNApath: sortmerna가 있는 폴더의 absolute path를 지정해준다.
             - sortmeRNA는 docker 이미지를 사용한 컨테이너 내에서는 "/sortmerna-2.1b"로 되어있다.
             - sortmeRNA가 False인 경우, 지정을 하지 않거나, #를 달아주어도 무관.
