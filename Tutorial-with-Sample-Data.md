@@ -2,7 +2,7 @@
 0. Download
     - 도커 컨테이너가 없는 경우, 만들어준다.
         ```bash
-        docker run -it --memory="512G" --cpus=128 --name [본인이름_컨테이너명] snuhbmi/preproc
+        docker run -it -v '[서버 내 디렉토리]:[컨테이너 내 디렉토리]' --memory="512G" --cpus=128 --name [본인이름_컨테이너명] snuhbmi/preproc
         ```
     - sample data와 reference를 다운받고 압축을 풀어준다.
         ```bash
