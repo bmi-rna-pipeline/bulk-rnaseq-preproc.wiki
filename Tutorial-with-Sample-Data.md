@@ -6,7 +6,7 @@
         ```
     - sample data와 reference를 다운받고 압축을 풀어준다.
         ```bash
-        wget https://www.dropbox.com/s/695b6dh232vnfnj/sample-data.tar.gz
+        wget https://www.dropbox.com/s/8nrvgre8z102cbe/sample-data.tar.gz
         tar -xvf sample-data.tar.gz && rm sample-data.tar.gz
         ```
     - Snakemake 파일들을 data 폴더와 generef 폴더가 있는 디렉토리(sample-data)에 다운 받는다.
@@ -17,7 +17,7 @@
         ```
 1. Data setup
     - “data” 폴더를 보면 샘플 데이터가 포함되어 있다.
-        - 샘플 데이터는 Saccharomyces cerevisiae (yeast) fastq파일로, **[GSE212193](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212193)**의 일부 데이터이다.
+        - 샘플 데이터는 Saccharomyces cerevisiae (yeast) fastq파일로, [GSE212193](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212193)**의 일부 데이터이다.
         - wt_KOH_ls_y3 샘플의 read 1과 2, wt_ctrl_ls_y1 샘플의 read 1과 2가 있는 PE 데이터이다.
     - 먼저, “data” 폴더를 확인하고, fastq.gz/fq.gz/fastq/fq 파일인지 확인한다.
             
