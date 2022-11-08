@@ -21,7 +21,7 @@
 2. Snakemake directory preparation
     - Working directory로 사용할 폴더에 cd를 한 후, data와 genome 파일을 만들어준다.
         ```bash
-        mkdir data genome
+        mkdir data genome config
         ```
     - Working directory에 snakemake 파일들을 다운받는다.
         
@@ -31,7 +31,7 @@
         ```
         
     - Working directory의 폴더명은 원하는데로 수정할 수 있지만, 그 외의 폴더명 (data, genome, workflow)은 유지한다.
-    - data 폴더에 전처리할 fastq파일을 저장하면 된다. {sample ID}\_{read number} 또는 SE의 경우 {sample ID}로 되어있어야 snakemake가 돌아가기 때문에 수정이 필요하면 한다.
+    - data 폴더에 전처리할 fastq파일을 저장하면 된다. {sample ID}\_{read number} 또는 SE의 경우 {sample ID}_se로 되어있어야 snakemake가 돌아가기 때문에 수정이 필요하면 한다.
         - PE의 경우: sample1_1.fastq, sample1_2.fastq.gz와 비슷한 형식
             - 예시: sample_001.fq.gz파일을  sample_1.fq.gz로 바꿔준다
                 
@@ -40,7 +40,7 @@
                 rename "s/001.fq.gz/1.fq.gz/" *.fq.gz
                 ```
                 
-        - SE의 경우: sample1.fq, sample2.fastq.gz와 비슷한 형식 (_1 또는 _2로 끝나지 않게끔 한다.)
+        - SE의 경우: sample1_se.fq, sample2_se.fastq.gz와 비슷한 형식 (_1 또는 _2로 끝나지 않게끔 한다.)
         - 확장자를 확인 후 config 파일 수정
 
     - genome 파일은 reference fasta파일과 gtf/gff파일이 넣어야 된다.
@@ -73,6 +73,11 @@
         |	|  sample1_2.fastq.gz
         |	|  sample2_1.fastq.gz
         |	|  ...
+        |
+        └── config
+        |	|  
+        |	|  samples.csv
+        |	|  genome.csv
         |
         └── genome
         	|  reference.fa
